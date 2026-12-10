@@ -41,13 +41,13 @@ int formatMenue() {
     clearScreen();
     printf("Which Sudoku Format?\n");
     printf("1. 9x9\n");
-    printf("2. Return to main menu: 0\n");
+    printf("2. Return to main menu:\n");
     scanf("%d",&choice);
 
     if (choice == 1) {
         // Call function to solve 9x9 Sudoku
         return 1;
-    } else if (choice == 0) {
+    } else if (choice == 2) {
         displayMainMenu();
         return 0;
     } else {
