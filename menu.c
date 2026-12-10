@@ -9,14 +9,49 @@ void clearScreen() {
     #endif
 }
 
-void displayMenu() {
+int formatMenue();  
+
+void displayMainMenu() {
+    int choice;
+    int formatechoice;
     clearScreen();
     printf("Welcome to the Sudoku Solver!\n");
-    printf("1. Option 1\n");
-    printf("2. Option 2\n");
-    printf("3. Option 3\n");
+    printf("Choose an option:\n");
+    printf("1. Solve Sudoku\n");
+    printf("2. Generate Sudoku\n");
+    printf("3. Check Solution\n");
     printf("4. Exit\n");
-    printf("Please select an option: ");
+    scanf("%d",&choice);
     
-    
+    if (choice == 1) {
+        formatechoice = formatMenue();
+    } else if (choice == 2) {
+        formatechoice = formatMenue();
+    } else if (choice == 3) {
+        formatechoice = formatMenue();
+    } else if (choice == 4) {
+        exit(0);
+    } else {
+        displayMainMenu();
+    }
+}
+
+int formatMenue() {
+    int choice;
+    clearScreen();
+    printf("Which Sudoku Format?\n");
+    printf("1. 9x9\n");
+    printf("2. Return to main menu: 0\n");
+    scanf("%d",&choice);
+
+    if (choice == 1) {
+        // Call function to solve 9x9 Sudoku
+        return 1;
+    } else if (choice == 0) {
+        displayMainMenu();
+        return 0;
+    } else {
+        printf("Invalid choice. Please try again.\n");
+        return formatMenue();
+    }
 }

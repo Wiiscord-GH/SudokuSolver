@@ -2,6 +2,6 @@
 
 int main()
 {
-    displayMenu();
+    displayMainMenu();
     return 0;
 }
