@@ -3,16 +3,15 @@
 
 void clearScreen() {
     #ifdef _WIN32
-        system("cls");
+        system("cls"); // Windows Clear Terminal Command
     #else
-        system("clear");
+        system("clear"); // Unix/Linux Clear Terminal Command
     #endif
 }
 
 void displayMenu() {
     clearScreen();
     printf("Welcome to the Sudoku Solver!\n");
-    clearScreen();
     printf("1. Option 1\n");
     printf("2. Option 2\n");
     printf("3. Option 3\n");
