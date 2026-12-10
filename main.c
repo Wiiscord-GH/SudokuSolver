@@ -1,6 +1,7 @@
-#include <stdio.h>
+#include "menu.c"
+
 int main()
 {
-    printf("Hello, World!\n");
+    displayMenu();
     return 0;
 }
