@@ -1,6 +1,6 @@
-#include "menu.h"
+#include "display/menu.h"
 
-int main()
+int main(void)
 {
     displayMainMenu();
     return 0;
