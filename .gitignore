@@ -1,18 +1,42 @@
-# Compiled program
+# Compiled executables & build directories
 main
-
-# macOS debug symbols
-*.dSYM/
-
-# Object files and other build output
-*.o
+*.exe
 *.out
+*.app
+build/
 
-# macOS system files
+# Object files, precompiled headers & libraries
+*.o
+*.obj
+*.ko
+*.elf
+*.d
+*.gch
+*.pch
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Debug symbols & crash dumps
+*.dSYM/
+*.pdb
+*.ilk
+*.idb
+core
+core.*
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
 .DS_Store
-
-
-
-
-.vscode/c_cpp_properties.json
-.vscode/tasks.json
+._*
+Thumbs.db
+Desktop.ini
