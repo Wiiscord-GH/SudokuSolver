@@ -5,9 +5,9 @@
 
 void clearScreen(void) {
     #ifdef _WIN32
-        system("cls"); // Windows Clear Terminal Command
+        system("cls");
     #else
-        printf("\033[2J\033[3J\033[H");
+        printf("\033[2J\033[3J\033[H"); // Clear screen, scrollback, then move cursor home
         fflush(stdout);
     #endif
 }
@@ -31,6 +31,7 @@ void displayMainMenu(void) {
         case 2: {
             formatechoice = formatMenue();
             if (formatechoice == 1) {
+                // Temporary test board until generator is implemented
                 int testsudoku[9][9] = {
                     {5, 3, 0, 0, 7, 0, 0, 0, 0},
                     {6, 0, 0, 1, 9, 5, 0, 0, 0},
@@ -67,7 +68,6 @@ int formatMenue(void) {
 
     switch (choice) {
         case 1:
-            // Call function to solve 9x9 Sudoku
             return 1;
         case 2:
             displayMainMenu();

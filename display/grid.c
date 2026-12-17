@@ -7,7 +7,7 @@ void printSudoku(int grid[9][9]) {
     printf("┌───────┬───────┬───────┐\n");
 
     for (int r = 0; r < 9; r++) {
-        if (r > 0 && r % 3 == 0) {
+        if (r > 0 && r % 3 == 0) { // Horizontal 3x3 block divider
             printf("├───────┼───────┼───────┤\n");
         }
 
@@ -19,7 +19,7 @@ void printSudoku(int grid[9][9]) {
                 printf("%d ", grid[r][c]);
             }
 
-            if ((c + 1) % 3 == 0) {
+            if ((c + 1) % 3 == 0) { // Vertical 3x3 block divider
                 printf("│ ");
             }
         }
