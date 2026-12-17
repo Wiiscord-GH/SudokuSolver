@@ -1,7 +1,8 @@
+#include "menu.h"
 #include <stdio.h>
 #include <stdlib.h>
 
-void clearScreen() {
+void clearScreen(void) {
     #ifdef _WIN32
         system("cls"); // Windows Clear Terminal Command
     #else
@@ -9,9 +10,7 @@ void clearScreen() {
     #endif
 }
 
-int formatMenue();  
-
-void displayMainMenu() {
+void displayMainMenu(void) {
     int choice;
     int formatechoice;
     clearScreen();
@@ -36,7 +35,7 @@ void displayMainMenu() {
     }
 }
 
-int formatMenue() {
+int formatMenue(void) {
     int choice;
     clearScreen();
     printf("Which Sudoku Format?\n");
